@@ -1,0 +1,63 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f9f9f9;
+}
+/* vertical NavBar */
+.Narbar.vertical{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 10px 20px ;
+    box-shadow: 0 2px 8px rgba(red, green, blue, alpha);
+}
+.Narbar.vertical{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+.Narbar.vertical a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+/* horizontal narbar */
+.Narbar.horizontal{
+    width: 150px;
+    padding: 20px ;
+    background: #fff;
+    box-shadow: 2px 0 8 rgba(red, green, blue, alpha);
+    height: 100hv;
+
+.Narbar.horizontal a{
+    display: block;
+    margin: 10px 0;
+    text-decoration: none;
+    color: #333;
+    transition: color 0.3s ease;
+}
+/* pseudo-selector */
+.Narbar.horizontal a :hover{
+    color: #007bff;
+}
+/* layout */
+.main{
+    display: flex;
+}
+/* gallery */
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px ;
+    padding: 20px;
+}
+.gallery img{
+    width: 100%;
+    border-radius: 8px;
+    transition:transform 0.3s;
+}
+/* Combinator-sibling selector */
+.gallery img:hover+img{
+    transform: scale(1.05);
+}

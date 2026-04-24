@@ -1,0 +1,52 @@
+.container{
+    width: 30%;
+    height: 30vh;
+    background-color: aqua;
+    border-radius: 6px;
+    margin: 200px auto;
+    padding: 200px;
+    position: relative;
+
+
+}
+.btn{
+    padding: 10px 15px;
+    background-color: rgb(red, green, blue);
+    border: none;
+    border-radius: 5px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    cursor: pointer;
+    
+
+}
+:hover.btn{
+    background-color: #ffffff3a;
+}
+.fixed{
+width: 70%;
+height: 20px;
+background-color: blue;
+position: fixed;
+margin-top: 50px;
+}
+.sticky{
+    position: sticky;
+    top: 0;
+    margin-top: 30px;
+    background-color: pink;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+.login{
+    color: blueviolet;
+}
+.signup {
+    background-color: blue;
+    margin-left: 10px;
+    padding: 8px 16px;
+    color: white;}

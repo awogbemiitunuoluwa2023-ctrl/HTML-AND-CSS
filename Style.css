@@ -1,0 +1,78 @@
+body{
+    background-color: rgb(0, 255, 21);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+img{
+    border-radius: 500px;
+    height: 80px;
+    width: 80px;
+}
+.container{
+background-color: rgb(255, 192, 203);
+color: pink;
+padding: 10px;
+border-radius: 3px;
+width: 50%;
+height: 300px;
+box-sizing: 0px 0px 0px ;
+margin: 20px;
+font-size: larger;
+font-weight: bold;
+cursor: pointer;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* .one{
+    background-color: blue;
+    width: 300px;
+    height: 300px;
+}
+#two{
+    background-color:red ;
+    width: 30opx;
+    height: 300px;
+}
+
+h1{
+   background-color:rgb(255, 0, 0) ;
+    width: 300px;
+    height: 300px;
+} 
+body{
+    background-image:url(cake.jpg);
+    background-repeat: no-repeat ;
+    background-position: right top;
+    background-attachment: scroll;
+
+} */

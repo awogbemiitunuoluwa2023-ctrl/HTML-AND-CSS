@@ -1,0 +1,35 @@
+body{
+background-color: pink;
+}
+
+.form{
+    background-color:pink;
+    width: 5000%;
+    height: 6000px;
+    margin-left: 500px ;
+    margin: top 70px;
+    border-radius: 20px; 
+}
+h2{
+    padding-left: 40px;
+    padding-top: 20px;
+    color: pink;
+}
+#Name{
+    height: 20px;
+    width: 300px;
+}
+
+.btn{
+    background-color: blue;
+    color: blue;
+    padding: 10px;
+    border-radius: 3px;
+    width: 50px;}
+    
+.submit{
+    border: solid pink;
+    border: 5px;
+    width: 80px;
+    height: 30px;
+}

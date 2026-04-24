@@ -1,0 +1,57 @@
+h1{
+    background-color: pink;
+    border: 3px solid black;
+}
+.container{
+    width: 90%;
+    background-color: aliceblue;
+    height: 500px;
+    display: flex;
+    gap: 10px;
+    position: sticky;
+}
+.div-1{
+    width: 30%;
+    height: 300px;
+    border: 2px solid black;
+    margin: 20px;
+    background-color: aqua;
+
+}
+.div-2{
+    width: 30%;
+    height: 300px;
+    border: 2px solid black;
+    margin: 20px;
+    background-color: plum;
+
+}
+.div-3{
+    width: 30%;
+    height: 300px;
+    border: 2px solid black;
+    margin: 20px;
+    background-color: palevioletred;
+
+}
+/* img{
+    width: 200px;
+    height: 200px;
+    border-radius: 40%;
+    margin-left: 500px;
+    position: relative;
+} */
+.btn{
+    background-color: azure;
+    color: beige;
+margin: 200px;
+width: 200px;
+height: 50px;
+font-size: 20px;
+border: none;
+border-radius: 5px;
+position: absolute;
+
+
+
+position: absolute;}
